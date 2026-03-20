@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<VBox alignment="CENTER" prefHeight="474.0" prefWidth="591.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.examenjavafx.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Pane fx:id="limpiar2" prefHeight="467.0" prefWidth="551.0">
+         <children>
+            <Pane layoutX="14.0" layoutY="13.0" prefHeight="204.0" prefWidth="165.0">
+               <children>
+                  <Button layoutX="8.0" layoutY="14.0" mnemonicParsing="false" onAction="#mostrarRectangulo" text="Mostrar Rectangulo" />
+                  <Button layoutX="8.0" layoutY="50.0" mnemonicParsing="false" onAction="#mostrarCuadrado" text="MostrarCuadrado" />
+                  <Button layoutX="8.0" layoutY="82.0" mnemonicParsing="false" onAction="#mostrarCirculo" text="Mostrar Circulo" />
+                  <Button layoutX="8.0" layoutY="117.0" mnemonicParsing="false" onAction="#limpiar" text="Limpiar" />
+                  <Label layoutX="6.0" layoutY="163.0" text="Bienvenido" />
+               </children>
+            </Pane>
+            <Pane layoutX="224.0" layoutY="15.0" prefHeight="281.0" prefWidth="299.0">
+               <children>
+                  <Circle fx:id="circulo" fill="DODGERBLUE" layoutX="60.0" layoutY="60.0" radius="46.0" stroke="BLACK" strokeType="INSIDE" visible="false" />
+                  <Rectangle fx:id="cuadrado" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="92.0" layoutX="142.0" layoutY="21.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="97.0" />
+                  <Rectangle fx:id="rectangulo" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="60.0" layoutX="40.0" layoutY="154.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="219.0" />
+                  <Button fx:id="areaCirculo" layoutX="17.0" layoutY="128.0" mnemonicParsing="false" onAction="#areACirculo" onDragDetected="#areACirculo" text="Calcular Area" visible="false" />
+                  <Button fx:id="areaCuadrado" layoutX="174.0" layoutY="128.0" mnemonicParsing="false" onAction="#areACuadrado" onDragDetected="#areACuadrado" text="Calcular Area" visible="false" />
+                  <Button fx:id="areaRectangulo" layoutX="116.0" layoutY="249.0" mnemonicParsing="false" onAction="#areARectanguloareARectangulo" onDragDetected="#areARectangulo" text="Calcular Area" visible="false" />
+               </children>
+            </Pane>
+            <Pane layoutX="14.0" layoutY="216.0" prefHeight="204.0" prefWidth="479.0">
+               <children>
+                  <TextField fx:id="radio" layoutX="21.0" layoutY="14.0" visible="false" />
+                  <Button fx:id="circulo1" layoutX="21.0" layoutY="76.0" mnemonicParsing="false" onAction="#areaCi" text="Calcular Area" visible="false" />
+                  <Button fx:id="limpiar22" layoutX="127.0" layoutY="76.0" mnemonicParsing="false" onAction="#limpiar2" text="Limpiar" visible="false" />
+                  <Label fx:id="resultado" layoutX="73.0" layoutY="49.0" />
+                  <TextField fx:id="cuadrado1" layoutX="21.0" layoutY="118.0" visible="false" />
+                  <Button fx:id="cuadrado1" layoutX="21.0" layoutY="165.0" mnemonicParsing="false" onAction="#areaCu" text="Calcular Area" visible="false" />
+                  <Button fx:id="limpiar22" layoutX="129.0" layoutY="165.0" mnemonicParsing="false" onAction="#limpiar2" text="Limpiar" visible="false" />
+                  <Label fx:id="resultado" layoutX="73.0" layoutY="148.0" />
+                  <TextField fx:id="base" layoutX="273.0" layoutY="14.0" visible="false" />
+                  <TextField fx:id="altura" layoutX="273.0" layoutY="54.0" visible="false" />
+                  <Label fx:id="resultado" layoutX="333.0" layoutY="93.0" />
+                  <Button fx:id="rectangulo1" layoutX="273.0" layoutY="118.0" mnemonicParsing="false" onAction="#areaRe" text="Calcular Area" visible="false" />
+                  <Button fx:id="limpiar22" layoutX="370.0" layoutY="118.0" mnemonicParsing="false" onAction="#limpiar2" text="Limpiar" visible="false" />
+               </children>
+            </Pane>
+         </children>
+      </Pane>
+   </children>
+</VBox>
